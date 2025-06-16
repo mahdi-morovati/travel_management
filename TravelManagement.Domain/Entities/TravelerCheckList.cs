@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using TravelManagement.Domain.Entities.Exceptions;
 using TravelManagement.Domain.Entities.ValueObjects;
 using TravelManagement.Shared.Abstractions.Domain;
 
@@ -33,5 +29,50 @@ namespace TravelManagement.Domain.Entities
 
         }
 
+        public void AddItem(TravelerItem item)
+        {
+            var alreadyExists = _items.Any(i => i.Name == item.Name);
+
+            if (alreadyExists)
+            {
+                throw new TravelItemAlreadyExistsException(_name, item.Name);
+            }
+
+            _items.AddLast(item);
+        }
+
+        public void AddItems(IEnumerable<TravelerItem> items)
+        {
+            foreach (var item in items)
+            {
+                AddItem(item);
+            }
+        }
+
+        public void TakeIem(string itemName)
+        {
+            var item = GetItem(itemName);
+            var TravelerItem = item with { IsTaken = true };
+
+            _items.Find(item).Value = TravelerItem;
+        }
+
+        private TravelerItem GetItem(string itemName)
+        {
+            var item = _items.SingleOrDefault(i => i.Name == itemName);
+
+            if (item is null)
+            {
+                throw new TravelerItemNotFoundException(itemName);
+            }
+
+            return item;
+        }
+
+        public void RemoveItem(string itemName)
+        {
+            var item = GetItem(itemName);
+            _items.Remove(item);
+        }
     }
 }

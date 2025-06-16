@@ -7,7 +7,7 @@ using TravelManagement.Domain.Entities.Exceptions;
 
 namespace TravelManagement.Domain.Entities.ValueObjects
 {
-    public class TravelerItem
+    public record TravelerItem
     {
         public string Name { get; }
         public uint Quantity { get; }
