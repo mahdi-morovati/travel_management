@@ -5,11 +5,11 @@ using System.Text;
 using System.Threading.Tasks;
 using TravelManagement.Domain.Entities.Exceptions;
 
-namespace TravelManagement.Domain.Entities.ValueObjects
+namespace TravelManagement.Domain.ValueObjects
 {
     public record TravelerCheckListName
     {
-        public string Value{ get; }
+        public string Value { get; }
 
         public TravelerCheckListName(string value)
         {

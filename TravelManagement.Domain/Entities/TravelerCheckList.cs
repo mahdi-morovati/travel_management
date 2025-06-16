@@ -1,5 +1,5 @@
-﻿using TravelManagement.Domain.Entities.Exceptions;
-using TravelManagement.Domain.Entities.ValueObjects;
+﻿using TravelManagement.Domain.Exceptions;
+using TravelManagement.Domain.ValueObjects;
 using TravelManagement.Shared.Abstractions.Domain;
 
 namespace TravelManagement.Domain.Entities

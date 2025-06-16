@@ -1,11 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using TravelManagement.Domain.Entities.Exceptions;
+﻿using TravelManagement.Domain.Exceptions;
 
-namespace TravelManagement.Domain.Entities.ValueObjects
+namespace TravelManagement.Domain.ValueObjects
 {
     public record TravelerItem
     {
