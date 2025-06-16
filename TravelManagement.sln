@@ -3,9 +3,32 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.9.34728.123
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelManagement.Domain", "TravelManagement.Domain\TravelManagement.Domain.csproj", "{8A05F6F2-33F1-4D19-B48C-168A34FA3EFD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{2392C4EA-F5D6-412E-B75D-C1439600856C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelManagement.Shared.Abstractions", "TravelManagement.Shared.Abstractions\TravelManagement.Shared.Abstractions.csproj", "{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A05F6F2-33F1-4D19-B48C-168A34FA3EFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A05F6F2-33F1-4D19-B48C-168A34FA3EFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A05F6F2-33F1-4D19-B48C-168A34FA3EFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A05F6F2-33F1-4D19-B48C-168A34FA3EFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819} = {2392C4EA-F5D6-412E-B75D-C1439600856C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DE082364-AE07-44CB-A44A-B7C3D02A70CA}
