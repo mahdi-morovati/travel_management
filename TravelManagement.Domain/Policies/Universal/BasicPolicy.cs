@@ -1,13 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using TravelManagement.Domain.ValueObjects;
+﻿using TravelManagement.Domain.ValueObjects;
 
 namespace TravelManagement.Domain.Policies.Universal
 {
-    internal sealed class BasicPolicy : ITravelerItemPolicy
+    internal sealed class BasicPolicy : ITravelerItemsPolicy
     {
         private const uint MaximumQuantityOfClothes = 7;
         public bool IsApplicable(PolicyData _) => true;

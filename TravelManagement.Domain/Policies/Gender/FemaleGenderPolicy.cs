@@ -2,7 +2,7 @@
 
 namespace TravelManagement.Domain.Policies.Gender
 {
-    internal sealed class FemaleGenderPolicy : ITravelerItemPolicy
+    internal sealed class FemaleGenderPolicy : ITravelerItemsPolicy
     {
         public bool IsApplicable(PolicyData data) => data.Gender is Consts.Gender.Female;
 
