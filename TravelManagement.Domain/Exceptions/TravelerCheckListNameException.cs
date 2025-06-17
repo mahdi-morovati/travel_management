@@ -5,12 +5,12 @@ using System.Text;
 using System.Threading.Tasks;
 using TravelManagement.Shared.Abstractions.Exceptions;
 
-namespace TravelManagement.Domain.Entities.Exceptions
+namespace TravelManagement.Domain.Exceptions
 {
     public class TravelerCheckListNameException : TravelerCheckListException
     {
         public TravelerCheckListNameException() : base("Traveler CheckList list name cannot be empty.")
-         {
+        {
         }
     }
 }

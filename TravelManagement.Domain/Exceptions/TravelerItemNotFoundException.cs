@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using TravelManagement.Shared.Abstractions.Exceptions;
 
-namespace TravelManagement.Domain.Entities.Exceptions
+namespace TravelManagement.Domain.Exceptions
 {
     internal class TravelerItemNotFoundException : TravelerCheckListException
     {

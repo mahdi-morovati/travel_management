@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using TravelManagement.Domain.Entities.Exceptions;
 
-namespace TravelManagement.Domain.Entities.ValueObjects
+namespace TravelManagement.Domain.ValueObjects
 {
     public record TravelerCheckListId
     {
