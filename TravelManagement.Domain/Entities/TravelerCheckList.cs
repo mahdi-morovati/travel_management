@@ -1,4 +1,5 @@
-﻿using TravelManagement.Domain.Exceptions;
+﻿using TravelManagement.Domain.Events;
+using TravelManagement.Domain.Exceptions;
 using TravelManagement.Domain.ValueObjects;
 using TravelManagement.Shared.Abstractions.Domain;
 
@@ -39,6 +40,8 @@ namespace TravelManagement.Domain.Entities
             }
 
             _items.AddLast(item);
+
+            AddEvent(new TravelerItemAdded(this, item));
         }
 
         public void AddItems(IEnumerable<TravelerItem> items)
@@ -49,12 +52,20 @@ namespace TravelManagement.Domain.Entities
             }
         }
 
-        public void TakeIem(string itemName)
+        public void TakeItem(string itemName)
         {
             var item = GetItem(itemName);
             var TravelerItem = item with { IsTaken = true };
 
             _items.Find(item).Value = TravelerItem;
+            AddEvent(new TravelerItemTaken(this, item));
+        }
+
+        public void RemoveItem(string itemName)
+        {
+            var item = GetItem(itemName);
+            _items.Remove(item);
+            AddEvent(new TravelerItemRemoved(this, item));
         }
 
         private TravelerItem GetItem(string itemName)
@@ -69,10 +80,5 @@ namespace TravelManagement.Domain.Entities
             return item;
         }
 
-        public void RemoveItem(string itemName)
-        {
-            var item = GetItem(itemName);
-            _items.Remove(item);
-        }
     }
 }
