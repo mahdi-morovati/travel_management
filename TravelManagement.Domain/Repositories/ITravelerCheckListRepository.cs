@@ -5,7 +5,7 @@ namespace TravelManagement.Domain.Repositories
 {
     public interface ITravelerCheckListRepository
     {
-        Task<TravelerCheckList> GetAsyc(TravelerCheckListId id);
+        Task<TravelerCheckList> GetAsync(TravelerCheckListId id);
         Task AddAsync(TravelerCheckList travelerCheckList);
         Task UpdateAsync(TravelerCheckList travelerCheckList);
         Task DeleteAsync(TravelerCheckList travelerCheckList);

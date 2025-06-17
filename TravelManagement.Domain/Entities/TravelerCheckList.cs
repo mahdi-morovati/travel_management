@@ -52,7 +52,7 @@ namespace TravelManagement.Domain.Entities
             }
         }
 
-        public void TakeIem(string itemName)
+        public void TakeItem(string itemName)
         {
             var item = GetItem(itemName);
             var TravelerItem = item with { IsTaken = true };
