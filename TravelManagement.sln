@@ -11,7 +11,11 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TravelManagement.Shared.Abs
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TravelManagement.Application", "TravelManagement.Application\TravelManagement.Application.csproj", "{9A6B7ABE-004C-4E64-940F-A841AFC7A4B3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelManagement.API", "TravelManagement.API\TravelManagement.API.csproj", "{27E96CB7-A61E-4E0B-9FC9-01BF311B55AC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TravelManagement.API", "TravelManagement.API\TravelManagement.API.csproj", "{27E96CB7-A61E-4E0B-9FC9-01BF311B55AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelManagement.Shared", "TravelManagement.Shared\TravelManagement.Shared.csproj", "{9A392E71-42FD-4B65-89D2-8EBF45607589}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelManagement.Infrastructure", "TravelManagement.Infrastructure\TravelManagement.Infrastructure.csproj", "{C1AEBFD1-3F29-4E77-B57F-39B8D0B65BA3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,12 +39,21 @@ Global
 		{27E96CB7-A61E-4E0B-9FC9-01BF311B55AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{27E96CB7-A61E-4E0B-9FC9-01BF311B55AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{27E96CB7-A61E-4E0B-9FC9-01BF311B55AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A392E71-42FD-4B65-89D2-8EBF45607589}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A392E71-42FD-4B65-89D2-8EBF45607589}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A392E71-42FD-4B65-89D2-8EBF45607589}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A392E71-42FD-4B65-89D2-8EBF45607589}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1AEBFD1-3F29-4E77-B57F-39B8D0B65BA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1AEBFD1-3F29-4E77-B57F-39B8D0B65BA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1AEBFD1-3F29-4E77-B57F-39B8D0B65BA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1AEBFD1-3F29-4E77-B57F-39B8D0B65BA3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{71ECDCAB-8D8B-4C3F-B94D-7D5C4CFE1819} = {2392C4EA-F5D6-412E-B75D-C1439600856C}
+		{9A392E71-42FD-4B65-89D2-8EBF45607589} = {2392C4EA-F5D6-412E-B75D-C1439600856C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DE082364-AE07-44CB-A44A-B7C3D02A70CA}
