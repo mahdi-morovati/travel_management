@@ -1,6 +1,10 @@
-﻿namespace TravelManagement.Application.Queries
+﻿using TravelManagement.Application.DTO;
+using TravelManagement.Shared.Abstractions.Queries;
+
+namespace TravelManagement.Application.Queries
 {
-    internal class GetTravelerCheckList
+    public class GetTravelerCheckList : IQuery<TravelerCheckListDto>
     {
+        public Guid Id { get; set; }
     }
 }
