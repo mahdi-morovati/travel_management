@@ -1,8 +1,9 @@
 ﻿using TravelManagement.Application.DTO;
+using TravelManagement.Application.Queries;
 using TravelManagement.Domain.Repositories;
 using TravelManagement.Shared.Abstractions.Queries;
 
-namespace TravelManagement.Application.Queries.Handlers
+namespace TravelManagement.Infrastructure.EF.Queries.Handlers
 {
     public class GetTravelerCheckListHandler : IQueryHandler<GetTravelerCheckList, TravelerCheckListDto>
     {
