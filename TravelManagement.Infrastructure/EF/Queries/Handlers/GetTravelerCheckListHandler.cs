@@ -1,24 +1,28 @@
-﻿using TravelManagement.Application.DTO;
+﻿using Microsoft.EntityFrameworkCore;
+using TravelManagement.Application.DTO;
 using TravelManagement.Application.Queries;
 using TravelManagement.Domain.Repositories;
+using TravelManagement.Infrastructure.EF.Contexts;
+using TravelManagement.Infrastructure.EF.Models;
 using TravelManagement.Shared.Abstractions.Queries;
 
 namespace TravelManagement.Infrastructure.EF.Queries.Handlers
 {
-    public class GetTravelerCheckListHandler : IQueryHandler<GetTravelerCheckList, TravelerCheckListDto>
+    internal sealed class GetTravelerCheckListHandler : IQueryHandler<GetTravelerCheckList, TravelerCheckListDto>
     {
-        private readonly ITravelerCheckListRepository _repository;
+        private readonly DbSet<TravelerCheckListReadModel> _TravelerCheckLists;
 
-        public GetTravelerCheckListHandler(ITravelerCheckListRepository repository)
+        public GetTravelerCheckListHandler(ReadDbContext context)
         {
-            _repository = repository;
+            _TravelerCheckLists = context.TravelerCheckList;
         }
 
-        public async Task<TravelerCheckListDto> HandleAsync(GetTravelerCheckList query)
-        {
-            var travelerCheckList = await _repository.GetAsync(query.Id);
-            /*TODO: we needs mapping */
-            return null;
-        }
+        public Task<TravelerCheckListDto> HandleAsync(GetTravelerCheckList query)
+        => _TravelerCheckLists
+            .Include(pl => pl.Items)
+            .Where(pl => pl.Id == query.Id)
+            .Select(pl => pl.AsDto())
+            .AsNoTracking()
+            .SingleOrDefaultAsync();
     }
 }
