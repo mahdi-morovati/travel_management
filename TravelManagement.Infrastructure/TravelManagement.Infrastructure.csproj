@@ -7,6 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="DPK.Foundation.EntityFrameworkCore" Version="8.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\TravelManagement.Application\TravelManagement.Application.csproj" />
     <ProjectReference Include="..\TravelManagement.Domain\TravelManagement.Domain.csproj" />
     <ProjectReference Include="..\TravelManagement.Shared.Abstractions\TravelManagement.Shared.Abstractions.csproj" />
