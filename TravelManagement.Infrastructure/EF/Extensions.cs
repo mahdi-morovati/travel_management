@@ -8,6 +8,10 @@ using TravelManagement.Application.Services;
 using TravelManagement.Infrastructure.EF.Respositories;
 using TravelManagement.Infrastructure.EF.Services;
 using TravelManagement.Infrastructure.EF.Options;
+using TravelManagement.Application.DTO;
+using TravelManagement.Application.Queries;
+using TravelManagement.Infrastructure.EF.Queries.Handlers;
+using TravelManagement.Shared.Abstractions.Queries;
 
 
 namespace TravelManagement.Infrastructure.EF
@@ -18,6 +22,9 @@ namespace TravelManagement.Infrastructure.EF
         {
             services.AddScoped<ITravelerCheckListRepository, TravelerCheckListRepository>();
             services.AddScoped<ITravelerCheckListReadService, TravelerCheckListReadService>();
+
+        //    services.AddScoped<IQueryHandler<SearchTravelerCheckList, IEnumerable<TravelerCheckListDto>>,
+        //SearchTravelerCheckListHandler>();
 
             var options = configuration.GetOptions<DataBaseOptions>("DataBaseConnectionString");
             services.AddDbContext<ReadDbContext>(ctx =>
