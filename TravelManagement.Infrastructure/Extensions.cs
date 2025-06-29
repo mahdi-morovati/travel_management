@@ -16,11 +16,10 @@ namespace TravelManagement.Infrastructure
             services.AddSQLDB(configuration);
             services.AddQueries();
             services.AddSingleton<IWeatherService, DumbWeatherService>();
-             
-            services.TryDecorate(typeof(ICommandHandler<>), typeof(LoggingCommandHandlerDecorator <>));
+
+            services.TryDecorate(typeof(ICommandHandler<>), typeof(LoggingCommandHandlerDecorator<>));
 
             return services;
         }
     }
 }
-  
