@@ -2,6 +2,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using TravelManagement.Application.Services;
 using TravelManagement.Infrastructure.EF;
+using TravelManagement.Infrastructure.Logging;
 using TravelManagement.Infrastructure.Services;
 using TravelManagement.Shared.Abstractions.Commands;
 using TravelManagement.Shared.Queries;
@@ -15,7 +16,8 @@ namespace TravelManagement.Infrastructure
             services.AddSQLDB(configuration);
             services.AddQueries();
             services.AddSingleton<IWeatherService, DumbWeatherService>();
-
+             
+            services.TryDecorate(typeof(ICommandHandler<>), typeof(LoggingCommandHandlerDecorator<>));
 
             return services;
         }
